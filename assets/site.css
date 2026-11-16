@@ -580,6 +580,19 @@
                 background: var(--copper-soft); color: var(--copper); font: 700 .85rem var(--font-mono); }
   .feature h3 { font-size: 1.02rem; }
   .feature p { color: var(--muted); font-size: .9rem; margin-top: 5px; }
+  /* ---------- packing & dispatch photo grid ---------- */
+  .photo-grid { columns: 3 280px; column-gap: var(--sp-5); }
+  .photo-tile { display: block; width: 100%; margin: 0 0 var(--sp-5); padding: 0;
+                break-inside: avoid; text-align: left; background: var(--surface);
+                border: 1px solid var(--line); border-radius: var(--r);
+                overflow: hidden; box-shadow: var(--shadow-1);
+                transition: transform .2s var(--ease), border-color .2s var(--ease), box-shadow .2s var(--ease); }
+  .photo-tile:hover { transform: translateY(-3px); border-color: var(--copper); box-shadow: var(--shadow-2); }
+  .photo-tile img { width: 100%; height: auto; background: var(--surface-2); }
+  .photo-cap { display: block; padding: 12px 15px 14px; font-size: .84rem;
+               line-height: 1.45; color: var(--muted); }
+  .photo-tile:hover .photo-cap { color: var(--text); }
+
   .media-frame { border-radius: var(--r-lg); overflow: hidden; border: 1px solid var(--line);
                  box-shadow: var(--shadow-2); background: #fff; }
   .media-frame img { width: 100%; height: auto; }

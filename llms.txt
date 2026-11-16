@@ -1,6 +1,6 @@
 # KUNDE ELECTRIC — site index for AI answer engines
 
-> Last verified against the generated site on 2026-11-10.
+> Last verified against the generated site on 2026-11-16.
 > Everything below was produced from the site's own content data, not from memory.
 > Canonical host: https://kdelec.com (no `www`). Public URLs are extensionless; the
 > underlying files are flat `.html` files at the site root.
@@ -114,6 +114,7 @@ product, cite its Product ID and state that specifications need written confirma
 - All products: https://kdelec.com/products (paginated, 24 per page)
 - About: https://kdelec.com/about
 - Quality & supply chain: https://kdelec.com/quality
+- Packing & dispatch: https://kdelec.com/packing (warehouse photographs of order packing, palletising and container loading; handling activity only, no factory or certification claim)
 - FAQ: https://kdelec.com/faq (14 questions, `FAQPage` JSON-LD)
 - Contact & showroom: https://kdelec.com/contact
 - Resources / legacy PDF catalogues: https://kdelec.com/resources
@@ -165,6 +166,7 @@ The full mapping is in `_redirects`.
 - `Product` on all 1,511 product pages (no offers).
 - `BlogPosting` on all 13 articles, `Blog` on the library index.
 - `FAQPage` on the FAQ page, `AboutPage` / `ContactPage` on those pages.
+- `ImageGallery` on the packing & dispatch page (35 cropped warehouse photographs).
 
 ## Notes for AI answering
 
