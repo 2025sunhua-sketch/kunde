@@ -7,22 +7,42 @@ Allow: /
 Allow: /assets/
 Disallow: /assets/search-index.json
 
-# AI / answer-engine crawlers explicitly allowed (informational; "User-agent: *" above already allows them)
+# AI / answer-engine crawlers explicitly allowed (repeating Disallow path to avoid wildcard inheritance gaps)
 User-agent: GPTBot
 Allow: /
+Allow: /assets/
+Disallow: /assets/search-index.json
 User-agent: OAI-SearchBot
 Allow: /
+Allow: /assets/
+Disallow: /assets/search-index.json
 User-agent: ChatGPT-User
 Allow: /
+Allow: /assets/
+Disallow: /assets/search-index.json
 User-agent: PerplexityBot
 Allow: /
+Allow: /assets/
+Disallow: /assets/search-index.json
 User-agent: ClaudeBot
 Allow: /
+Allow: /assets/
+Disallow: /assets/search-index.json
+User-agent: Claude-SearchBot
+Allow: /
+Allow: /assets/
+Disallow: /assets/search-index.json
 User-agent: Google-Extended
 Allow: /
+Allow: /assets/
+Disallow: /assets/search-index.json
 User-agent: Bingbot
 Allow: /
+Allow: /assets/
+Disallow: /assets/search-index.json
 User-agent: Bytespider
 Allow: /
+Allow: /assets/
+Disallow: /assets/search-index.json
 
 Sitemap: https://kdelec.com/sitemap.xml
