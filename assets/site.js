@@ -93,7 +93,8 @@
   let index = null, loading = false, activeIdx = -1;
 
   async function loadIndex() {
-    if (index || loading) return;
+    if (index) { render(input ? input.value : ''); return; }
+    if (loading) return;
     loading = true;
     if (searchFoot) searchFoot.textContent = 'Loading catalogue index…';
     try {
@@ -102,7 +103,7 @@
       index = await res.json();
       if (searchFoot) searchFoot.textContent =
         index.length.toLocaleString('en-US') + ' products indexed · type to filter · ↑↓ to navigate · Esc to close';
-      render('');
+      render(input ? input.value : '');
     } catch (err) {
       if (searchFoot) searchFoot.textContent = 'Search index unavailable — use the product catalogue instead.';
     } finally { loading = false; }
@@ -132,13 +133,16 @@
     return String(s).replace(/[&<>"']/g, c =>
       ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   }
-  function openSearch() {
+  function openSearch(initialQuery = '') {
     if (!overlay) return;
     overlay.classList.add('open');
     overlay.setAttribute('aria-hidden', 'false');
     document.body.classList.add('no-scroll');
     setMega(false); setDrawer(false);
-    input?.focus();
+    if (input) {
+      if (initialQuery) input.value = initialQuery;
+      input.focus();
+    }
     loadIndex();
   }
   function closeSearch() {
@@ -147,7 +151,17 @@
     overlay.setAttribute('aria-hidden', 'true');
     if (!drawer?.classList.contains('open')) document.body.classList.remove('no-scroll');
   }
-  $$('[data-open-search]').forEach(b => b.addEventListener('click', openSearch));
+  $$('[data-open-search]').forEach(b => b.addEventListener('click', () => openSearch(b.dataset.searchQ || '')));
+  $('#hero-search-form')?.addEventListener('submit', e => {
+    e.preventDefault();
+    openSearch($('#hero-search-input')?.value.trim() || '');
+  });
+  $$('.sidebar-toggle').forEach(btn => btn.addEventListener('click', () => {
+    const sb = btn.closest('.sidebar');
+    if (!sb) return;
+    const open = sb.classList.toggle('is-open');
+    btn.setAttribute('aria-expanded', String(open));
+  }));
   $('#search-close')?.addEventListener('click', closeSearch);
   overlay?.addEventListener('click', e => { if (e.target === overlay) closeSearch(); });
   input?.addEventListener('input', () => render(input.value));
@@ -212,10 +226,12 @@
     if (e.key === 'ArrowRight') showLb(lbIdx + 1);
   });
 
-  /* ------------------------------------------- prefill enquiry from query */
+  /* ------------------------------------------- prefill enquiry & ?q= search */
   const qs = new URLSearchParams(location.search);
   const prefill = qs.get('product');
   if (prefill && $('#f-product')) $('#f-product').value = prefill;
+  const initialQ = qs.get('q');
+  if (initialQ) openSearch(initialQ);
 
   /* ------------------------------------------------------------ copy email */
   $$('[data-copy]').forEach(btn => btn.addEventListener('click', async () => {

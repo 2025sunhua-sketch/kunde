@@ -1,6 +1,6 @@
 # KUNDE ELECTRIC — site index for AI answer engines
 
-> Last verified against the generated site on 2026-12-09.
+> Last verified against the generated site on 2026-12-10.
 > Everything below was produced from the site's own content data, not from memory.
 > Canonical host: https://kdelec.com (no `www`). Public URLs are extensionless; the
 > underlying files are flat `.html` files at the site root.
