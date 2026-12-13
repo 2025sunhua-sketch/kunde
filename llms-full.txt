@@ -1,0 +1,331 @@
+# KUNDE ELECTRIC — Extended Engineering & Catalogue Reference (llms-full.txt)
+
+> Verified snapshot generated on 2026-12-13. Canonical site: https://kdelec.com (English only).
+> Entity: Yiwu Kunde Electric Co., Ltd. (KUNDE ELECTRIC), established 2015 in Yiwu, Zhejiang, China.
+> Address: A0-033~035, Binwang Market, Yiwu, Zhejiang, China | Email: sales@kdelec.com | Tel/WhatsApp: +86-13566954989
+
+## Sourcing Partner Scope & Policy
+- Yiwu-based sourcing and quality-control partner working with partner factories in the Yiwu power-fittings cluster.
+- Total catalogue: 1,511 products across 39 verified categories with 8,019 WebP photographs.
+- Quotation model: Every SKU or multi-line Bill of Materials (BOM) is quoted in writing per enquiry; no prices, MOQs, lead times or blanket certification claims are published on the site.
+- Dimension drawings inside supplier detail images are visual references; buyers should request a written model datasheet before finalizing drawings or orders.
+
+## Complete 39-Category Engineering Guides
+## Terminals & Connection (7 categories · 252 listings)
+
+### Copper Lugs (33 items) — https://kdelec.com/category-copper-terminal
+Copper lugs provide low-resistance terminations for stranded or solid copper conductors landing on copper busbars, switchgear studs, and distribution equipment pads. Within this browse category, listings span single-hole and double-hole palm designs, tubular compression barrels, inspection sight-hole variants, and tinned finishes suited for humid or corrosive enclosures. Because barrel wall thickness, tongue width, and stud hole alignment differ across series such as DT, DTG, SC, and AUS, buyers should screen candidate shapes visually and then verify exact conductor cross-section compatibility, plating specification, and matching hex or indent crimp die references on a written datasheet before placing an order.
+Checkpoints:
+- Confirm copper grade, surface plating finish (bare vs. tin-plated), and whether the barrel requires an inspection sight hole.
+- Match stud hole diameter, double-hole pitch, and palm width against your busbar or equipment terminal pad.
+- Verify conductor cross-section range, barrel inner/outer diameter, and compatible hydraulic or mechanical crimping die.
+
+### Bimetal Lugs (36 items) — https://kdelec.com/category-copper-and-aluminum-terminal
+Bimetal lugs solve the dissimilar-metal transition where an aluminum conductor terminates onto a copper busbar, breaker pad, or transformer stud. By joining an aluminum barrel to a copper palm inside the factory-finished component, these lugs keep the bimetallic boundary sealed away from ambient moisture that would otherwise accelerate galvanic corrosion. Listings here include standard single-hole DTL series, double-hole DTLS heavy palms, square-head styles, and pre-insulated variants. Always treat source detail photographs as visual references and request a written datasheet confirming barrel fill compound, transition weld integrity, stud bore, and compression die sequence.
+Checkpoints:
+- Verify that the aluminum barrel is paired with an aluminum conductor and the copper palm lands on a copper interface.
+- Confirm whether anti-oxide jointing compound is pre-filled inside the barrel and sealed with an end cap.
+- Request written barrel dimensions, palm thickness, stud bore geometry, and recommended crimp die order.
+
+### Aluminum Lugs (12 items) — https://kdelec.com/category-aluminum-terminal
+Aluminum lugs are used where aluminum conductors terminate onto compatible aluminum busbars, equipment pads, or matched aluminum connection blocks. Because aluminum forms a rapid insulating oxide film on contact with air and expands more under thermal cycling than copper, proper barrel geometry and surface preparation are essential for stable contact resistance. This category covers tubular compression aluminum lugs and bolted aluminum terminal styles across multiple pad configurations. Before ordering, confirm alloy grade, anti-oxide compound requirements, barrel length, and compression die tooling against a written model datasheet.
+Checkpoints:
+- Confirm the receiving equipment pad is aluminum-compatible to avoid unmitigated dissimilar-metal contact.
+- Check wire-brushing and anti-oxide paste instructions required inside the compression barrel.
+- Verify conductor stranding compatibility, stud hole size, and number of compressions on the datasheet.
+
+### Bare Terminals (16 items) — https://kdelec.com/category-bare-terminal
+Bare uninsulated terminals provide compact, heat-tolerant wire terminations inside protected control cabinets, junction boxes, relays, and electrical assemblies where external sleeve insulation is not required or where heat-shrink tubing is applied separately. The listings in this category include non-insulated ring, fork (spade), pin, blade, and tubular ferrule formats stamped or formed from copper or brass strip. Since wire strand fit and stud clearance depend heavily on seam construction and plating thickness, buyers should review candidate shapes and confirm wire range, stud size, and crimping jaw profile in writing.
+Checkpoints:
+- Select terminal tongue shape (ring for captive security, fork for quick slide-in mounting, or pin/blade for clamp blocks).
+- Confirm whether the barrel is brazed seam or open-ended and match it to a compatible ratchet crimp tool.
+- Verify wire gauge compatibility, plating finish, and tongue width against adjacent terminal block barriers.
+
+### Insulated Terminals (69 items) — https://kdelec.com/category-insulated-terminal
+Insulated terminals combine a conductive metal barrel with a color-coded polymer sleeve to add electrical clearance, vibration strain relief, and quick wire-range identification inside control panels, appliances, automotive harnesses, and distribution boards. Listings here span ring, fork, spade, butt splice, bullet, and cord-end bootlace ferrules in vinyl, nylon, or heat-shrink jacket styles. Because sleeve dielectric behavior, flared entry funnels, and crimp die profiles vary by jacket material, confirm wire cross-section range, sleeve material, and compatible insulated crimping dies on a written datasheet prior to bulk procurement.
+Checkpoints:
+- Specify sleeve type (vinyl for general enclosure wiring, nylon with copper grip sleeve for vibration, or heat-shrink for moisture sealing).
+- Confirm stud or tab mating dimensions (ring bore, fork opening, or quick-disconnect blade width and thickness).
+- Verify whether pre-insulated ferrules are single-entry or twin-entry and match the recommended crimping profile.
+
+### Terminal Blocks (72 items) — https://kdelec.com/category-terminal-block
+Terminal blocks organize multi-wire power distribution, control signaling, and equipment internal wiring inside panels, switchgear cabinets, and industrial enclosures. This category covers rail-mounted screw and spring blocks, barrier strip blocks, brass ground/neutral distribution bars, pluggable PCB connectors, and heavy-duty busbar distribution blocks. Selecting the right block requires matching conductor entry direction, pole count, center-to-center pitch, housing material, and rail or panel mounting geometry. Use the listing photos to screen configuration and confirm electrical and mechanical ratings on the written datasheet.
+Checkpoints:
+- Confirm mounting style (rail-mounted modular block, panel feed-through, barrier strip, or PCB pluggable).
+- Verify conductor cross-section range, screw clamp vs. spring cage mechanism, and pole count.
+- Check housing flame-retardancy details, jumper bridge accessories, and end-plate or marker availability.
+
+### New Energy Terminals (14 items) — https://kdelec.com/category-new-energy-terminal
+New energy terminals address high-current battery storage, photovoltaic combiner, inverter, and EV power distribution connections where compact routing, low contact heating, and clean enclosure access matter. Listings in this category include specialized copper busbar lugs, angled palms, multi-way energy storage connectors, and heavy battery post terminals. Because battery packs and DC distribution cabinets often impose tight bend radii, dual-hole anti-rotation pads, or specialized plating needs, buyers should screen terminal geometry from the gallery and request a written datasheet verifying material grade, hole spacing, and torque guidance.
+Checkpoints:
+- Check palm angle, offset step height, and stud hole pattern against battery module or inverter busbar clearances.
+- Confirm plating finish and whether insulated protective boots or covers are supplied with the terminal.
+- Verify conductor flexibility compatibility (fine-stranded welding or battery cable vs. standard stranded cable).
+## Clamps & Line Hardware (7 categories · 337 listings)
+
+### Parallel Groove Clamps (36 items) — https://kdelec.com/category-parallel-groove-clamp
+Parallel groove (PG) clamps join two bare overhead conductors side by side for non-tension branch taps, jumper loops, and transformer or arrester droppers on distribution lines. Listings here cover aluminum-body PG clamps, bimetallic copper-aluminum transition PG clamps, and multi-bolt heavy-duty variants designed to maintain steady clamping pressure across thermal cycles. Selecting the correct PG clamp requires verifying both main and tap conductor diameters, metal compatibility (aluminum-to-aluminum vs. aluminum-to-copper), bolt count, and corrosion-resistant fastener material via written datasheet.
+Checkpoints:
+- Confirm separate groove ranges for both the main run conductor and the branch tap conductor.
+- Specify whether a bimetallic copper-lined groove is needed to prevent galvanic corrosion on mixed-metal taps.
+- Check bolt count, fastener material, and whether torque-controlled or Belleville spring washers are required.
+
+### Insulated Piercing Clamps (60 items) — https://kdelec.com/category-insulated-piercing-clamp
+Insulated piercing clamps (IPCs) create rapid, reliable branch connections on insulated aerial bundled cables (ABC) and covered overhead conductors without stripping the outer insulation. Tightening the torque-controlled shear-head bolt drives precision metal teeth through the jacket into the conductor strands while elastomeric seals enclose the tap interface against moisture ingress. This category includes single-bolt and double-bolt IPCs for main-to-branch taps and street-lighting drops. Always confirm exact main and branch cross-section ranges, tooth plating, shear-head behavior, and end-cap accessories in writing.
+Checkpoints:
+- Verify both main line and branch tap insulated conductor cross-section ranges on the written datasheet.
+- Confirm tooth material (tinned copper or aluminum alloy) for compatibility with aluminum or copper conductors.
+- Check shear-head bolt mechanism, waterproof sealing boot design, and insulated branch end-cap inclusion.
+
+### Strain Clamps (43 items) — https://kdelec.com/category-strain-clamp
+Strain clamps (dead-end tension clamps) anchor overhead conductors at terminal poles, angle towers, and substation dead-ends, carrying full mechanical line tension without damaging conductor strands. Within this category you will find bolted aluminum-alloy strain clamps, wedge-type dead-end clamps, preformed helical grip assemblies, and pistol-grip NLL/NXJ styles suited to bare ACSR, AAC, or covered conductors. Buyers should identify conductor outer diameter, bare vs. insulated construction, required clevis or eye hardware, and mechanical slip characteristics on a written datasheet before confirming an order.
+Checkpoints:
+- Match clamp body style (bolted U-bolt, wedge self-tightening, or helical) to bare ACSR/AAC or insulated cable.
+- Confirm conductor outer diameter range and whether liner sleeves or armor tape are recommended.
+- Verify clevis pin size, eye orientation, and compatibility with adjacent insulator strings or pole brackets.
+
+### Anchor Clamps (34 items) — https://kdelec.com/category-anchor-clamp
+Anchor clamps provide fast, tool-free or minimal-tool dead-end anchoring for insulated aerial bundled cables (ABC), neutral messengers, and overhead service drop lines at poles and building facades. Most designs use UV-stabilized engineering polymer bodies paired with self-adjusting conical wedges and a stainless or galvanized steel flexible bail wire that loops cleanly onto pole hooks or brackets. Browse the category photos for bail length and wedge slot style, then confirm messenger or cable outer diameter range, core count compatibility, and mechanical datasheet values in writing.
+Checkpoints:
+- Confirm whether the clamp anchors a bare/insulated neutral messenger or grips all cores of a self-supporting service drop.
+- Verify cable outer diameter range, wedge insert material, and UV/weathering housing details.
+- Check bail wire opening length and whether matching pole hooks or wall brackets are required.
+
+### Suspension Clamps (32 items) — https://kdelec.com/category-suspension-clamp
+Suspension clamps support overhead bare conductors, neutral messengers, and aerial bundled cables at intermediate tangent poles or slight angle structures along straight spans. By cradling the cable inside a smooth, contoured saddle and allowing controlled articulation around a pivot bracket, suspension clamps reduce bending stress caused by wind vibration and thermal sag. Listings include aluminum-body bare conductor clamps and polymer-insert ABC suspension assemblies with pole hooks or link fittings. Confirm cable outer diameter, articulation angle, and bracket mounting details via written datasheet.
+Checkpoints:
+- Verify conductor or messenger outer diameter range and whether an elastomeric cushion insert is included.
+- Confirm pole attachment hardware (open hook, bolted strap, or socket-clevis link) for your structure.
+- Check maximum line deviation angle and clamping bolt tightening guidance on the datasheet.
+
+### Equipment Clamps (27 items) — https://kdelec.com/category-equipment-cable-clamp
+Equipment cable clamps connect overhead bus conductors, flexible jumpers, or stranded cables directly onto transformer bushings, circuit breakers, disconnect switches, and substation apparatus studs. Unlike line-to-line tap clamps, equipment clamps feature a bolted or compression palm drilled with NEMA or multi-hole pad patterns alongside single or twin conductor clamping grooves. Listings include copper, aluminum, and bimetallic equipment clamps for straight or angled take-offs. Confirm stud pad hole spacing, conductor diameter range, and metal transition requirements in writing before ordering.
+Checkpoints:
+- Verify whether the equipment stud or pad is copper, brass, or aluminum to select copper, aluminum, or bimetal clamp palms.
+- Confirm palm orientation (straight, angled, or T-takeoff) and exact pad bolt-hole pattern.
+- Check main conductor groove diameter range and clamping bolt tightening sequence.
+
+### Overhead Line Fittings (105 items) — https://kdelec.com/category-electric-power-fittings
+Overhead line fittings encompass the forged, cast, and stamped link hardware that joins insulators, crossarms, strain clamps, and pole structures across distribution and transmission networks. This large category covers ball-eyes, socket-clevises, U-shackles, anchor shackles, yoke plates, pole-line hooks, guy grips, crossarm braces, and vibration dampers. Because safe mechanical rigging requires exact pin diameters, throat clearances, and hot-dip galvanizing finish matching across mating parts, use the listing detail graphics for visual screening and confirm full mechanical dimensions and hardware compatibility in writing.
+Checkpoints:
+- Match mating connection geometry (ball-and-socket size, clevis throat width, and pin diameter) across adjacent hardware.
+- Confirm surface protection finish (hot-dip galvanized steel vs. forged aluminum or ductile iron) for site corrosion exposure.
+- Request written dimensional drawings for pole hooks, brackets, and link fittings when assembling complete strings.
+## Grounding & Insulation (6 categories · 266 listings)
+
+### Grounding Materials (133 items) — https://kdelec.com/category-grounding-material
+Grounding and earthing materials protect substations, towers, lightning protection systems, and industrial facilities by providing low-impedance fault current paths to earth. This extensive category includes copper-bonded ground rods, solid copper rods, rod-to-cable clamps (U-bolt, C-clamp, and acorn styles), exothermic welding molds and powder, copper tapes, earth bars, test links, and inspection pits. Because soil corrosivity, rod diameter, and conductor cross-section determine clamp and weld mold sizing, confirm exact thread sizes, copper bonding method, and conductor compatibility on a written datasheet.
+Checkpoints:
+- Verify ground rod diameter, thread profile (if extendable with couplers), and core/cladding specification.
+- Match ground clamp groove geometry to round rod, flat copper tape, or stranded bare copper conductor.
+- Confirm exothermic weld mold cable/rod size combinations and ignition accessories if welding kits are ordered.
+
+### Resin Insulators (15 items) — https://kdelec.com/category-resin-insulator
+Epoxy resin insulators provide rigid mechanical support and electrical isolation for indoor switchgear cubicles, busbar chambers, motor control centers, and medium-voltage distribution panels. Moulded with embedded brass or galvanized steel threaded inserts, resin post and standoff insulators resist tracking and vibration in compact enclosure layouts. Listings here cover conical, cylindrical, and stepped standoff profiles in multiple heights and insert thread sizes. Always confirm insert thread depth, mounting torque limits, creepage profile, and operating environment details against a written datasheet.
+Checkpoints:
+- Confirm top and bottom insert thread sizes, thread depth, and bolt engagement length.
+- Verify insulator body height and base footprint against switchgear busbar phase clearances.
+- Check indoor vs. cabinet humidity conditions and confirm dimensional tolerances in writing.
+
+### Composite Insulators (21 items) — https://kdelec.com/category-composite-insulator
+Composite polymeric insulators combine a high-strength fiberglass-reinforced core rod with hydrophobic silicone rubber weather sheds and crimped metal end-fittings. Their lightweight, shatter-resistant construction simplifies pole-top handling and resists vandalism and heavy pollution flashover compared to brittle alternatives. This category covers suspension, dead-end, and pin/post composite insulators with clevis, ball, socket, or tongue end-fittings. Before ordering, confirm creepage path geometry, shed spacing, metal end-fitting dimensions, and mechanical datasheet specifications in writing for your line design.
+Checkpoints:
+- Verify end-fitting configuration on both ends (e.g., ball-socket, clevis-tongue, or flat bracket base).
+- Confirm overall structural length, shed count, and pollution creepage requirement for the installation zone.
+- Request written dimensional drawings and mechanical datasheet values matching your project specification.
+
+### Porcelain Insulators (59 items) — https://kdelec.com/category-ceramic-insulator
+Porcelain (ceramic) insulators remain a proven choice for overhead distribution lines, substation bus supports, guy-wire strain isolation, and low-voltage shackle spools due to their surface hardness, thermal stability, and long field track record. This category includes pin-type, spool/shackle, suspension disc, stay/guy strain, and post porcelain insulators in glazed brown or grey finishes. Because spindle thread sizes, pin hole tapers, and glaze color preferences vary by utility specification, buyers should review gallery photos and request a written datasheet confirming exact dimensions and hardware fit.
+Checkpoints:
+- Confirm insulator family (pin, spool/shackle, guy strain, disc, or post) and required glaze finish.
+- Verify spindle pin thread or clevis bolt hole diameter for crossarm and bracket compatibility.
+- Specify protective carton and crate packaging requirements for fragile ceramic freight handling.
+
+### Lightning Arresters (6 items) — https://kdelec.com/category-lightning-arrester
+Surge and lightning arresters protect overhead transformers, switchgear, and distribution lines by diverting transient overvoltage surges safely to ground while isolating normal line voltage. Listings in this category cover polymer-housed and porcelain-housed distribution arresters, mounting brackets, and disconnector accessories. Because arrester selection depends strictly on system nominal voltage, maximum continuous operating voltage, grounding configuration, and mounting bracket geometry, treat product photos as visual identification only and request a complete written datasheet and test documentation before procurement.
+Checkpoints:
+- Confirm system voltage class, earthing configuration, and discharge parameters against a written datasheet.
+- Verify mounting bracket style, line-lead terminal type, and ground-lead disconnector requirements.
+- Request specific project documentation or test reports in writing before finalizing any order.
+
+### Drop-out Fuses (32 items) — https://kdelec.com/category-drop-out-fuse
+Drop-out fuse cutouts protect overhead distribution transformers and lateral branch lines by clearing overcurrents and visibly dropping the fuse holder tube open so line crews can verify isolation from the ground. This category includes polymer-housed and porcelain-housed expulsion fuse cutouts, load-break hook-equipped units, and spare fuse tubes. Because cutout assemblies must match system insulation level, mounting bracket style, and replaceable fuse link length, buyers should confirm electrical ratings, bracket geometry, and spare link compatibility on a written datasheet.
+Checkpoints:
+- Confirm insulator body material (silicone composite vs. porcelain) and mounting bracket configuration.
+- Verify fuse tube rating, button-head vs. removable-head fuse link compatibility, and terminal clamp type.
+- Check whether spare fuse tubes or matching expulsion fuse links are needed in the same BOM.
+## Switchgear & Protection (8 categories · 237 listings)
+
+### Isolating Switches (18 items) — https://kdelec.com/category-isolating-switch
+Isolating switches provide visible, positive circuit disconnection for maintenance isolation on overhead distribution lines, pole-mounted substations, and indoor/outdoor switchgear bays. Listings here include single-pole and three-pole outdoor knife isolators, porcelain or composite base disconnectors, and operating hook-stick mechanisms. Since isolator selection depends on continuous current rating, phase spacing, mounting orientation, and interlocking needs, use the product gallery to identify the mechanical layout and confirm full electrical ratings, dimensional footprint, and operating accessories in writing.
+Checkpoints:
+- Confirm pole count (single-pole hook-operated vs. gang-operated three-pole) and installation posture.
+- Verify terminal pad hole pattern, insulator material, and operating linkage or hook-stick ring details.
+- Request written electrical ratings and dimensional mounting drawings before panel or pole fabrication.
+
+### Fuse Links (30 items) — https://kdelec.com/category-fuse
+Fuse links provide sacrificial overcurrent protection across residential distribution boards, industrial motor circuits, photovoltaic strings, and overhead drop-out cutouts. This category brings together cylindrical cartridge fuses, NH blade-type HRC fuse links, bolt-down automotive/DC fuses, expulsion fuse links for drop-out cutouts, and matching fuse holders/bases. Because breaking capacity, time-current curve (fast-acting vs. time-delay), physical body dimensions, and holder clip compatibility vary strictly by application, confirm full part specs and holder pairing on a written datasheet.
+Checkpoints:
+- Match physical form factor (cylindrical, NH knife blade, bolt-down, or drop-out cutout link) to the fuse holder.
+- Confirm operating characteristic (general purpose, motor backup, semiconductor, or PV/DC) in writing.
+- Verify whether fuse bases, blown-fuse indicators, and extraction handles are required alongside spare links.
+
+### Knife Switches (11 items) — https://kdelec.com/category-knife-switch
+Knife switches provide straightforward, visible manual isolation and changeover switching in low-voltage distribution boxes, agricultural pump panels, backup generator transfer panels, and workshop machinery. Listings cover single-throw and double-throw (changeover) knife switches in open-frame ceramic/bakelite bases or enclosed safety housings, with 1P, 2P, 3P, and 4P configurations. Because copper blade thickness, fuse-carrier options, and enclosure space dictate panel layout, review product photographs and confirm pole count, terminal lug compatibility, and dimensional footprint in writing.
+Checkpoints:
+- Select single-throw (ON-OFF isolation) or double-throw (A/B source changeover) action and required pole count.
+- Check whether integrated fuse clips are included on the switch base or if solid blades are supplied.
+- Confirm base mounting hole centers, handle throw clearance, and cable lug connection dimensions.
+
+### AC Contactors (21 items) — https://kdelec.com/category-contactor
+AC contactors perform frequent remote switching of industrial motors, heating banks, capacitor stages, and lighting loads inside control panels and motor starters. Listings here span compact rail-mounted modular contactors, standard three-pole industrial magnetic contactors, capacitor-switching variants, and matching thermal overload relays or auxiliary contact blocks. Because coil control voltage, coil frequency, main pole configuration, and auxiliary contact logic must match your control schematic precisely, confirm full coil and contact specifications on a written datasheet prior to ordering.
+Checkpoints:
+- Specify exact control coil voltage and AC/DC frequency required by your panel control circuit.
+- Confirm main pole arrangement, auxiliary NO/NC contact counts, and whether mechanical interlocks are needed.
+- Verify mounting compatibility with matching thermal overload relays and surge suppressors.
+
+### Distribution Boxes (24 items) — https://kdelec.com/category-distribution-box
+Distribution boxes and enclosures house miniature circuit breakers, residual current devices, meters, and industrial control hardware while shielding live components from dust, accidental contact, and outdoor weather. This category includes flush and surface-mounted plastic breaker boxes, weatherproof junction enclosures, transparent-window meter boxes, and sheet-steel control cabinets with mounting plates. Before ordering, confirm internal mounting-rail or mounting-plate capacity, hinged door style, knockouts or uncut gland plates, and environmental sealing details on a written datasheet.
+Checkpoints:
+- Verify internal usable space, mounting-rail module count or steel backplate dimensions, and door swing clearance.
+- Confirm enclosure material (ABS, polycarbonate, or powder-coated steel) for indoor vs. outdoor UV exposure.
+- Check cable entry knockouts, lock style, and mounting bracket accessories included with the box.
+
+### Solid State Relays (5 items) — https://kdelec.com/category-solid-state-relay
+Solid state relays (SSRs) switch AC or DC loads silently without moving mechanical contacts, making them ideal for rapid PID temperature control loops, plastic extrusion heaters, ovens, and packaging sealers where mechanical relays would wear out quickly. Listings cover single-phase and three-phase panel-mount SSRs alongside rail-mounted slim models and matching extruded aluminum heat sinks. Because semiconductor switching generates heat proportional to load current, always confirm input control signal range, zero-cross vs. random turn-on, load current derating, and heat-sink thermal pairing in writing.
+Checkpoints:
+- Confirm input control type (DC control vs. AC control) and output load type (AC zero-cross vs. DC load).
+- Select an appropriately sized aluminum heat sink and thermal compound/pad for continuous load current.
+- Verify protective clear safety covers and modular rail mounting clips if required for panel assembly.
+
+### Motor Protectors (21 items) — https://kdelec.com/category-motor-protector
+Motor protectors safeguard three-phase and single-phase electric motors against phase loss, phase imbalance, locked-rotor overload, undervoltage, and stall conditions before winding insulation fails. Listings in this category cover electronic phase-sequence and phase-failure relays, thermal overload relays, integrated motor starter protectors, and current-transformer digital protection modules. Because trip curves, CT aperture sizing, reset modes (manual vs. auto), and contactor mounting footprints vary by installation, review gallery photos and confirm full electrical settings on a written datasheet.
+Checkpoints:
+- Identify protection functions needed (overload, phase failure, phase sequence, unbalance, or under/overvoltage).
+- Confirm motor full-load current range and whether direct pass-through CTs or external CTs are used.
+- Verify rail-mount vs. panel cutout mounting and output relay contact ratings for your starter coil.
+
+### Switches Series (107 items) — https://kdelec.com/category-switch-series
+Industrial control switches and pilot devices form the human-machine interface on control consoles, machinery doors, hoist pendants, and distribution cabinets. This broad category covers momentary and latching pushbuttons, mushroom-head emergency stop switches, rotary selector switches, cam changeover switches, micro/limit switches, toggle switches, foot pedals, and hoist crane controllers. Because mounting cutout diameter (22mm vs. 16mm/30mm), contact block stackability (NO/NC), and actuation style must align with panel drawings, confirm mechanical cutout dimensions and contact logic on a written datasheet.
+Checkpoints:
+- Confirm panel mounting hole diameter, bezel material (plastic vs. metal), and whether illumination is required.
+- Verify contact block logic (NO, NC, or stackable modular blocks) and emergency-stop twist-to-release action.
+- For cam, limit, or foot switches, confirm circuit switching diagram, lever/roller style, and enclosure rating.
+## Controls, Tools & Accessories (11 categories · 418 listings)
+
+### Cable Accessories (31 items) — https://kdelec.com/category-cable-accessory
+Cable accessories support the routing, sealing, bundling, strain relief, and splicing of power and control cables inside enclosures, underground ducts, and outdoor trays. This category includes nylon and stainless steel cable glands (PG, metric, and NPT threads), nylon and stainless steel cable ties, spiral wrapping, marker tags, heat-shrink tubing, end caps, and insulating boots. Because thread pitch, clamping seal range, and UV or chemical resistance govern installation longevity, confirm thread specification, cable outer diameter range, and material grade on a written datasheet.
+Checkpoints:
+- For cable glands, verify exact thread standard (metric M, PG, or NPT) and outer cable diameter sealing range.
+- For cable ties and wraps, confirm indoor nylon vs. UV-resistant black or stainless steel for outdoor exposure.
+- For heat-shrink sleeves and end caps, check expanded-to-recovered diameter ratios and adhesive lining.
+
+### Industrial Plugs (24 items) — https://kdelec.com/category-industrial-plug
+Industrial plugs, sockets, and appliance inlets provide rugged, keyed power connections on construction sites, factory floors, generators, refrigerated containers, and temporary event distribution boards. Color-coded housings and clock-position earth-pin keying help prevent accidental mating across incompatible supply circuits, while gasketed locking collars guard against dust and water splash. Listings cover straight plugs, panel-mounted angled sockets, trailing connectors, and interlocked socket boxes. Confirm pin count, earth clock position, housing protection detail, and cable gland entry range in writing.
+Checkpoints:
+- Confirm pin configuration (e.g., 3P, 4P, or 5P) and earth-pin clock position to match existing site receptacles.
+- Select body style (trailing plug, inline connector, panel-mount socket, or wall-mount surface box).
+- Verify terminal screw clamping range and cable gland sealing grip for your flexible cord outer diameter.
+
+### Crimping Tools (15 items) — https://kdelec.com/category-crimping-tool
+Crimping tools and cable cutters ensure consistent mechanical and electrical compression across copper lugs, bimetal terminals, insulated sleeves, and overhead connectors. This category covers manual ratchet crimpers for small insulated/bare terminals, long-handle mechanical hex indent crimpers, integral hydraulic crimping pliers, split-head hydraulic pumps, and ratchet cable cutters. Because an undersized or mismatched die causes high-resistance hot spots or cracked lug barrels, always verify exact crimp die geometry, jaw stroke, and supported terminal range against a written datasheet.
+Checkpoints:
+- Match tool mechanism (ratchet indent, mechanical toggle, or hydraulic hex) to your terminal family and barrel thickness.
+- Confirm which die sets come included in the carrying case and whether custom hex dies are available.
+- Check cutter blade suitability (copper/aluminum cable only vs. steel-core ACSR) before ordering cable cutters.
+
+### Proximity Switches (148 items) — https://kdelec.com/category-sensor
+Proximity switches and industrial sensors provide non-contact object detection, end-of-travel limit sensing, and automated counting across packaging lines, conveyors, CNC machinery, and assembly stations. This large category includes inductive metal-sensing proximity switches (cylindrical M8-M30 and rectangular housings), capacitive sensors for non-metallic materials, photoelectric diffuse/retro-reflective/through-beam sensors, and magnetic cylinder switches. Because output logic (NPN vs. PNP, NO vs. NC), supply type (DC 3-wire vs. AC 2-wire), and flush vs. non-flush mounting must match your PLC input card, confirm specs in writing.
+Checkpoints:
+- Verify sensing principle (inductive for metal, capacitive for liquids/plastics, or photoelectric) and sensing distance.
+- Confirm electrical output (NPN vs. PNP, NO/NC/changeover) and DC vs. AC supply compatibility with your controller.
+- Check housing thread diameter, flush vs. non-flush shield style, and pre-wired cable vs. M12 connector.
+
+### Light Control Switches (9 items) — https://kdelec.com/category-light-control-switch
+Light control switches (photocells and dusk-to-dawn photo-switches) automate street lighting, perimeter floodlights, garden lamps, and signage based on ambient daylight levels. Listings include wired compact AS-series daylight sensors, twist-lock NEMA-base street-lamp photocontrols, and rainproof wall-mounted housings. Because load switching type (resistive incandescent vs. LED driver inrush), supply voltage, and time-delay filtering against passing headlights affect field reliability, confirm wiring diagram, load capacity, and weatherproof mounting details on a written datasheet.
+Checkpoints:
+- Verify supply voltage range and whether the load uses LED drivers, HID ballasts, or resistive lamps.
+- Confirm mounting format (twist-lock receptacle base, stem swivel, or bracket-mounted wired unit).
+- Check built-in switching delay and lux threshold adjustability on the written datasheet.
+
+### Timers (31 items) — https://kdelec.com/category-timer
+Digital and electromechanical timers schedule repeatable lighting, irrigation, pump cycling, ventilation, and machinery run-time control across commercial buildings and industrial panels. This category covers weekly programmable rail-mount time switches, panel-mounted countdown and cycle timers, hour meters (elapsed time counters), and quartz/mechanical 24-hour dial timers. Because supply voltage, backup battery retention during power outages, modular width, and SPDT/DPDT contact ratings determine panel fit, confirm full programming modes and wiring pinouts on a written datasheet.
+Checkpoints:
+- Select timing function (weekly clock schedule, repeat cycle, countdown preset, or cumulative hour meter).
+- Confirm control supply voltage, memory backup behavior, and output contact configuration.
+- Verify mounting-rail width or panel cutout dimensions (such as 48x48mm or 72x72mm) before cutting enclosures.
+
+### Counters (21 items) — https://kdelec.com/category-counter
+Industrial counters track production piece totals, coil turns, conveyor lengths, and machine cycle counts across packaging, textile, printing, and assembly lines. Listings include LED/LCD digital preset batch counters, dual-preset bidirectional counters with encoder inputs, electromechanical totalizers, and length-measuring meter wheels. Because input signal compatibility (dry contact, NPN/PNP proximity sensor, or rotary encoder), reset options, and relay output hold modes govern integration, confirm sensor compatibility, panel cutout size, and wiring schematic on a written datasheet.
+Checkpoints:
+- Verify input signal type (mechanical switch contact, NPN/PNP sensor, voltage pulse, or quadrature encoder).
+- Confirm whether you need a totalizer only or single/dual preset relay outputs for batch control.
+- Check power supply voltage, panel cutout dimensions, and front-panel IP sealing requirements.
+
+### Time Relays (43 items) — https://kdelec.com/category-time-relay
+Time relays introduce precise delay-on, delay-off, star-delta motor starting, flicker/pulse, or multi-function timing logic directly inside control cabinets without requiring a full PLC. This category covers slim rail-mount timers, classic 8-pin and 11-pin plug-in octal socket timers, star-delta starter relays, and knob-adjusted panel timers. Because socket pinout bases (PF083A, P2CF-08, etc.) and timing range scales must match existing panel wiring, review the socket and faceplate graphics and confirm exact function codes and coil voltage on a written datasheet.
+Checkpoints:
+- Confirm timing function (on-delay, off-delay, interval, symmetrical recycler, or star-delta motor changeover).
+- Verify mounting style (modular rail direct vs. 8-pin/11-pin plug-in socket) and whether matching sockets are needed.
+- Check wide-range AC/DC coil compatibility and DPDT/SPDT output contact arrangement.
+
+### Temperature Controllers (63 items) — https://kdelec.com/category-temperature-controller
+Temperature controllers regulate heating and cooling loops across plastic molding machines, packaging sealers, ovens, chillers, incubators, and industrial drying chambers. Listings here cover dual-display PID auto-tuning controllers, compact ON/OFF digital thermostats, analog dial regulators, and multi-size panel mounts paired with K/J thermocouple or PT100 RTD inputs. Because sensor input type, control output (relay, SSR voltage pulse, or 4-20mA), and panel cutout dimensions must align with your heater actuator and enclosure, confirm all input/output codes on a written datasheet.
+Checkpoints:
+- Confirm supported sensor probe types (thermocouple K/J/E, PT100 RTD, or NTC thermistor) and whether probes are needed.
+- Specify main control output (mechanical relay for contactors vs. DC voltage pulse for solid state relays).
+- Verify panel cutout size (e.g., 48x48, 48x96, 72x72, or 96x96mm) and alarm output count.
+
+### Liquid Level Controllers (13 items) — https://kdelec.com/category-liquid-level-controller
+Liquid level controllers automate pump fill, drainage, and dry-run protection in water tanks, sumps, boilers, cooling towers, and agricultural reservoirs. This category includes conductive electrode relay modules (using stainless steel probe rods for conductive liquids), cable-suspended mechanical float switches, and compact rail-mount level relays. Because tank fluid conductivity, pump motor power (requiring a contactor above relay ratings), and probe cable length determine safe operation, confirm electrode sensitivity, relay contact layout, and installation wiring on a written datasheet.
+Checkpoints:
+- Select sensing principle (conductive electrode probes for clean/wastewater vs. sealed float switches for turbulent sumps).
+- Confirm supply voltage, high/low probe rod arrangement, and whether matching stainless probes/holders are required.
+- Verify whether the controller switches a pump directly or drives an external AC contactor coil.
+
+### Warning Lights (20 items) — https://kdelec.com/category-warning-light
+Warning lights and signal towers provide clear visual and audible machine status, fault alarms, and safety alerts across factory automation lines, cranes, warehouses, and control panels. Listings include modular multi-tier LED stack signal towers (with optional buzzer), rotary/strobe beacons, compact panel pilot indicators, and industrial alarm sirens. Because mounting pole height, flash vs. steady illumination, audible buzzer presence, and AC/DC operating voltage determine visibility and wiring, confirm optical mode, voltage rating, and mounting base style on a written datasheet.
+Checkpoints:
+- Verify supply voltage (AC or DC) and whether steady, flashing, strobe, or rotary LED signaling is required.
+- Confirm audible buzzer need, sound option, and mounting base (direct flush, L-bracket, or extension pole).
+- Check color tier arrangement (red, amber, green, blue, white) for multi-layer stack signal towers.
+
+## Representative Product Series & SKU References
+- **Copper Lugs**: DT-N (ID 931280365: DT-N Narrow Head Copper Cable Lugs), DTC-200 (ID 931281281: DTC-200 Copper Cable Lugs American/Europen Standard), DTC-630 (ID 931281184: DTC-630 Copper Cable Lugs American/Europen Standard), DT (ID 931280395: DT Copper lugs), DTS (ID 931280422: DTS Double Holes Copper lugs)
+- **Bimetal Lugs**: DTL-1 (ID 931279745: DTL-1 Bimetal Lugs (Copper-Aluminum)), DTLS (ID 931279810: DTLS Double Holes Bimetal Lugs (Copper-Aluminum)), DTL-2 (ID 931279834: DTL-2 Bimetal Lugs (Copper-Aluminum)), DTL-F (ID 931279977: DTL-F Square Head Bimetal Lugs (Copper-Aluminum)), DTLF-S (ID 954831146: DTLF-S Square Head Double Holes Bimetal Cable Lugs)
+- **Aluminum Lugs**: AL-2H (ID 953784518: AL-2H Double Holes Aluminum Cable Lugs), DL (ID 931281097: DL Aluminum Lugs Cable Terminals), DLS (ID 931281122: DLS Double Holes Aluminum Lugs Cable Terminals), AU (ID 931281459: AU German Type Aluminum Cable Lugs(DIN Standard)), BLMT (ID 931283414: BLMT Aluminum Bolted Lugs Cable Terminals Alloy)
+- **Bare Terminals**: RNB (ID 941396820: RNB Non-insulated Ring Terminals), SQNB (ID 984529780: SQNB Square Tongue Terminals), RNB (ID 984529882: RNB 90°Non-insulated Ring Terminals), SNB (ID 941396829: SNB Non-insulated Fork Type Terminals), SNB (ID 984530265: SNB 90°Non-insulated Fork Type Terminals)
+- **Insulated Terminals**: RV (ID 945329903: RV Vinyl-insulated Ring Terminals), RVE (ID 941396822: RVE Easy Entry Insulated Ring Terminals), SV (ID 941396832: SV Vinyl-insulated Spade Terminals many colors oem accepted), DBV (ID 941404741: DBV Vinyl-insulated Blade Terminals), PTV (ID 941404738: PTV Vinyl-insulated Pin Terminals)
+- **Terminal Blocks**: KD001 (ID 933783903: KD001 Terminal Blocks), KD002 (ID 938454519: KD002 Wiring Terminal), KD003 (ID 933783968: KD003 Terminal Blocks), KD004 (ID 933784049: KD004 Terminal Blocks), KD005 (ID 933784119: KD005 Terminal Blocks)
+- **New Energy Terminals**: 30A (ID 952792466: 30A Industial Pair Plugs(Single Pole)), 40A (ID 952792335: 40A Industial Pair Plugs(Double Poles)), 50A (ID 952792314: 50A Industial Pair Plugs(Double Poles)), 50A (ID 952792208: 50A Parking Air Conditioner Waterproof Plug), 75A (ID 952792431: 75A Industial Pair Plugs(Single Pole))
+- **Parallel Groove Clamps**: APG-A (ID 931284878: APG-A Parallel Groove Clamps), APG-B (ID 984677623: APG-B Aluminum Parallel Groove Clamps), APG-C (ID 984677643: APG-C Aluminum Parallel Groove Clamps), CAPG-A (ID 931284915: CAPG-A Copper Aluminum Parallel Groove Clamps), CAPG-B (ID 984677665: CAPG-B Copper Aluminum Parallel Groove Clamps)
+- **Insulated Piercing Clamps**: CPB (ID 931285869: CPB Insulation Piercing Clamp), CPC-1 (ID 931285874: CPC-1 Insulation Piercing Clamp), CPC-2 (ID 984681213: CPC-2 Insulation Piercing Clamp), CPC-3 (ID 984681236: CPC-3 Insulation Piercing Clamp), CT-1 (ID 931285987: CT-1 Insulation Piercing Clamp)
+- **Strain Clamps**: PA2-35 (ID 933642095: PA2-35 Strain Clamps), PA4-35 (ID 984697133: PA4-35 Strain Clamp), CASU-1 (ID 970922922: CASU-1 Insulation Strain Clamp T), CASU-2 (ID 970923014: CASU-2 Insulation Strain Clamp T), CASU-3 (ID 984703057: CASU-3 Insulation Strain Clamp T)
+- **Anchor Clamps**: DN1 (ID 984707111: DN1 Anchor Clamp), DN123 (ID 984707115: DN123 Anchor Clamp), DN414 (ID 984707117: DN414 Anchor Clamp), NF010-016 (ID 933642961: NF010-016 Single-Core UV Protect Anchor Clamps), NF037 (ID 984707124: NF037 Single Core UV Protect Anchor Clamp)
+- **Suspension Clamps**: 95A (ID 931289504: 95A Suspension Clamps), 95B (ID 984723730: 95B Suspension Clamps), 95C (ID 984723739: 95C Suspension Clamps), 95D (ID 984723755: 95D Suspension Clamps), ARC (ID 984723762: ARC Suspension Clamps)
+- **Equipment Clamps**: SL (ID 931289298: SL Aluminum Terminal Connectors), SLG (ID 931289315: SLG Copper Aluminum Transition Terminal Connectors), SSYG (ID 931289473: SSYG Copper Aluminum Terminal Connector For Double-bundle Conductors(Compression Type)), SSY (ID 931289467: SSY Aluminum Terminal Connector For Double-bundle Conductors(Compression Type)), STL (ID 932447314: STL Copper Equipment Cable Clamps)
+- **Overhead Line Fittings**: BH (ID 942291518: BH Ball Hook), DB-Type (ID 942294143: DB-Type Adjustable Board), EB-Type (ID 942294115: EB-Type Hanging Plate), 942290335 (ID 942290335: L LV Triangle Connecting Plate), 984783397 (ID 984783397: L Type Triangle Shaped Yoke Plate)
+- **Grounding Materials**: 985005348 (ID 985005348: Copper Bonded Earth Rod (Un-Thread)-ER), 985008050 (ID 985008050: Copper Clad Steel Earth Rods- ERT), 985008061 (ID 985008061: Solid Copper Earth Rods-CER), 985008063 (ID 985008063: Two Headed Stud Copper Clad Steel Grounding Rod-SER), Coupling-CC12 (ID 985008068: Brass Coupling-CC12)
+- **Resin Insulators**: SM (ID 938017336: SM Series Insulator), MNS (ID 938017324: MNS Series Insulator), TSM (ID 938017315: TSM Series Insulator), 938017284 (ID 938017284: S Series Insulator), SB (ID 938017296: SB Series Insulator)
+- **Composite Insulators**: FXBW-11-70 (ID 985207837: FXBW-11-70 Composite Suspension Insulator), FXBW-33-70 (ID 985207964: FXBW-33-70 Composite Suspension Insulator), FXBU-15-70 (ID 985210223: FXBU-15-70 Composite Suspension Insulator), FXBU-25-70 (ID 985210249: FXBU-25-70 Composite Suspension Insulator), FXB-25-70 (ID 985210278: FXB-25-70 Composite Suspension Insulator)
+- **Porcelain Insulators**: 33KV (ID 954563557: 33KV HDPE Cable Spacer Insulator), CBQ10-630 (ID 984841202: CBQ10-630 Indoor High-Voltage Through-Wall Bushing), CWLB10-630A (ID 948495811: CWLB10-630A High-Voltage Wall Bushing), PVC (ID 984841243: PVC Insulator Binding Wire), 53-1 (ID 954502826: 53-1 Spool Porcelain Insulator)
+
+## Technical Library (15 Articles)
+- [Overhead Line Clamps Selection Matrix: PG, Piercing, Strain, Anchor and Suspension Families](https://kdelec.com/blog-overhead-line-clamps-selection-matrix) — 2026-12-09, 630 words
+- [Electrical Hardware Enquiry and Datasheet Verification Checklist for B2B Buyers](https://kdelec.com/blog-electrical-hardware-rfq-and-datasheet-checklist) — 2026-12-09, 604 words
+- [A Buyer's Map of the 39 Browse Categories](https://kdelec.com/blog-a-buyers-map-of-39-browse-categories) — 2026-11-10, 899 words
+- [Copper, Aluminum or Bimetal: Choosing a Termination Family](https://kdelec.com/blog-copper-aluminum-or-bimetal-terminations) — 2026-11-10, 853 words
+- [What a Product Page Tells You, and What Only a Datasheet Can](https://kdelec.com/blog-what-a-product-page-tells-you) — 2026-11-10, 793 words
+- [Preventing Galvanic Corrosion in Bimetallic Cable Lugs: Friction Welding vs. Mechanical Crimp](https://kdelec.com/blog-preventing-galvanic-corrosion-bimetallic-cable-lugs) — 2026-09-19, 458 words
+- [Tensile Strength Testing for Overhead Power Line Hardware: Ensuring Zero Field Failures](https://kdelec.com/blog-tensile-strength-testing-overhead-power-line-hardware) — 2026-09-19, 480 words
+- [Mechanical Reliability of Wedge vs. Bolt-Type Tension Clamps in ACSR Line Operations](https://kdelec.com/blog-mechanical-reliability-wedge-vs-bolt-tension-clamps) — 2026-09-16, 286 words
+- [Metallurgical Integrity in Bimetallic Cable Lugs: Preventing Galvanic Degradation](https://kdelec.com/blog-metallurgical-integrity-bimetallic-cable-lugs) — 2026-09-15, 251 words
+- [Avoiding Crimp Failure in Heavy-Duty Copper Cable Terminals: Wall Thickness & Die Selection](https://kdelec.com/blog-avoiding-crimp-failure-heavy-duty-copper-lugs) — 2026-09-14, 258 words
+- [Bimetallic Lugs: The Real Fix for Aluminum-to-Copper Galvanic Corrosion](https://kdelec.com/blog-bimetallic-lugs-prevent-galvanic-corrosion) — 2026-05-07, 1381 words
+- [Custom Power Fittings from Yiwu: Fast Turnaround, No Minimum Order Headaches](https://kdelec.com/blog-custom-power-fittings-yiwu-fast-response) — 2026-05-07, 1670 words
+- [Heavy-Duty Copper Terminals for High-Current Industrial Applications](https://kdelec.com/blog-heavy-duty-copper-terminals-industrial-applications) — 2026-05-07, 1577 words
+- [How to Choose the Right Cable Lugs for Your Project](https://kdelec.com/blog-how-to-choose-cable-lugs) — 2026-05-07, 174 words
+- [How to Specify Cable Lugs in Engineering Drawings: Tolerances, Material Codes, and Procurement Notes](https://kdelec.com/blog-how-to-specify-cable-lugs-engineering-drawings) — 2026-05-07, 248 words
+
+## Multi-SKU BOM Enquiry Workflow
+Buyers can collect SKUs across pages using the site's BOM Quote List or visit https://kdelec.com/contact to send product IDs, quantities, conductor material/cross-section, and destination for an itemized written quotation and datasheet package.

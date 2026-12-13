@@ -1,6 +1,6 @@
 # KUNDE ELECTRIC — site index for AI answer engines
 
-> Last verified against the generated site on 2026-12-10.
+> Last verified against the generated site on 2026-12-13.
 > Everything below was produced from the site's own content data, not from memory.
 > Canonical host: https://kdelec.com (no `www`). Public URLs are extensionless; the
 > underlying files are flat `.html` files at the site root.
@@ -34,10 +34,10 @@ Hours: Mon–Fri 09:00–18:00, Sat 09:00–12:00 (CST, UTC+8)
   title change will never change its URL. The numeric `pid` is the stable SKU.
 
 Example product URLs:
-- https://kdelec.com/product-dtl-1-bimetal-lugs-cable-terminals-cable-lugs-931279745  (DTL-1 Bimetal Lugs Cable Terminals Cable Lugs Copper Aluminum Lugs)
-- https://kdelec.com/product-dtls-double-holes-bimetal-lugs-cable-terminals-931279810  (DTLS Double Holes Bimetal Lugs Cable Terminals Cable Lugs Copper Aluminum Lugs)
-- https://kdelec.com/product-dtl-2-bimetal-lugs-cable-terminals-cable-lugs-931279834  (DTL-2 Bimetal Lugs Cable Terminals Cable Lugs Copper Lugs Aluminum Lugs)
-- https://kdelec.com/product-dtl-f-square-head-bimetal-lugs-cable-terminals-931279977  (DTL-F Square Head Bimetal Lugs Cable Terminals Cable Lugs Copper Aluminum Lugs)
+- https://kdelec.com/product-dtl-1-bimetal-lugs-cable-terminals-cable-lugs-931279745  (DTL-1 Bimetal Lugs (Copper-Aluminum))
+- https://kdelec.com/product-dtls-double-holes-bimetal-lugs-cable-terminals-931279810  (DTLS Double Holes Bimetal Lugs (Copper-Aluminum))
+- https://kdelec.com/product-dtl-2-bimetal-lugs-cable-terminals-cable-lugs-931279834  (DTL-2 Bimetal Lugs (Copper-Aluminum))
+- https://kdelec.com/product-dtl-f-square-head-bimetal-lugs-cable-terminals-931279977  (DTL-F Square Head Bimetal Lugs (Copper-Aluminum))
 - https://kdelec.com/product-dtlf-s-square-head-double-holes-bimetal-cable-lugs-954831146  (DTLF-S Square Head Double Holes Bimetal Cable Lugs)
 
 ### Category pages
@@ -122,6 +122,7 @@ product, cite its Product ID and state that specifications need written confirma
 - Privacy policy: https://kdelec.com/privacy-policy
 - Warranty & after-sales: https://kdelec.com/warranty-policy
 - Sitemap: https://kdelec.com/sitemap.xml
+- Extended AI engineering index: https://kdelec.com/llms-full.txt
 - Search index (machine-readable, 1,511 entries): https://kdelec.com/assets/search-index.json
 
 ### Technical articles
