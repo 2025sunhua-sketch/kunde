@@ -311,6 +311,10 @@
     syncBomUi();
     if (bomDialog && typeof bomDialog.showModal === 'function') bomDialog.showModal();
   });
+  $$('[data-open-bom]').forEach(btn => btn.addEventListener('click', () => {
+    syncBomUi();
+    if (bomDialog && typeof bomDialog.showModal === 'function') bomDialog.showModal();
+  }));
   $('#bom-close')?.addEventListener('click', () => bomDialog?.close());
   bomDialog?.addEventListener('click', e => { if (e.target === bomDialog) bomDialog.close(); });
   bomItemsEl?.addEventListener('input', e => {
@@ -432,6 +436,165 @@
     behavior: reduceMotion ? 'auto' : 'smooth' }));
   const onScroll = () => toTop?.classList.toggle('show', window.scrollY > 700);
   window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  /* ---------------------------------------------- /tools sizing calculators */
+  const toolAwg = $('#tool-awg');
+  if (toolAwg) {
+    const AWG_MM2 = {
+      '22 AWG': 0.326, '20 AWG': 0.518, '18 AWG': 0.823, '16 AWG': 1.31,
+      '14 AWG': 2.08, '12 AWG': 3.31, '10 AWG': 5.26, '8 AWG': 8.37,
+      '6 AWG': 13.3, '4 AWG': 21.2, '2 AWG': 33.6, '1 AWG': 42.4,
+      '1/0 AWG': 53.5, '2/0 AWG': 67.4, '3/0 AWG': 85.0, '4/0 AWG': 107.2,
+    };
+    const METRIC_STEPS = [0.5, 0.75, 1, 1.5, 2.5, 4, 6, 10, 16, 25, 35, 50, 70, 95, 120, 150, 185, 240, 300, 400, 500, 630];
+    const awgSel = $('#awg-select');
+    const mm2Inp = $('#mm2-input');
+    const metalSel = $('#awg-metal');
+    const typeSel = $('#awg-type');
+    const resSize = $('#awg-res-size');
+    const resFam = $('#awg-res-family');
+    const resSku = $('#awg-res-sku');
+    const resNote = $('#awg-res-note');
+    const resLink = $('#awg-res-link');
+    const bomBtn = $('#tool-awg-bom');
+    let curAwgSku = { pid: '931280395', mpn: 'DT', title: 'DT Copper lugs', cat: 'Copper Lugs' };
+
+    const pickMetric = area => {
+      for (const s of METRIC_STEPS) { if (s >= area * 0.96) return s; }
+      return 630;
+    };
+    const updateAwg = () => {
+      const raw = parseFloat(mm2Inp?.value || '25');
+      const area = Number.isFinite(raw) && raw > 0 ? raw : 25;
+      const metric = pickMetric(area);
+      const metal = metalSel?.value || 'cu-cu';
+      const role = typeSel?.value || 'lug';
+      let fam = 'Copper Lugs (DT / DTC / SC)';
+      let href = 'category-copper-terminal.html';
+      let note = 'Verify stud bolt diameter (M6-M16) and barrel wall style on the written datasheet.';
+
+      if (role === 'block') {
+        fam = 'Terminal Blocks (KD Series)';
+        href = 'category-terminal-block.html';
+        curAwgSku = { pid: '933783903', mpn: 'KD001', title: 'KD001 Terminal Blocks', cat: 'Terminal Blocks' };
+        note = 'Confirm pole count, mounting style, and current bridge requirements in writing.';
+      } else if (role === 'panel' || (metric <= 6 && metal === 'cu-cu')) {
+        fam = 'Insulated Ring & Spade Terminals (RV / SV)';
+        href = 'category-insulated-terminal.html';
+        curAwgSku = { pid: '945329903', mpn: 'RV', title: 'RV Vinyl-insulated Ring Terminals', cat: 'Insulated Terminals' };
+        note = 'Standard sleeves follow 0.5-1.5 mm² (Red), 1.5-2.5 mm² (Blue), and 4-6 mm² (Yellow).';
+      } else if (metal === 'al-cu') {
+        fam = 'Bimetal Lugs (DTL Series)';
+        href = 'category-copper-and-aluminum-terminal.html';
+        curAwgSku = metric >= 50
+          ? { pid: '931279834', mpn: 'DTL-2', title: 'DTL-2 Bimetal Lugs (Copper-Aluminum)', cat: 'Bimetal Lugs' }
+          : { pid: '931279745', mpn: 'DTL-1', title: 'DTL-1 Bimetal Lugs (Copper-Aluminum)', cat: 'Bimetal Lugs' };
+        note = 'Friction-welded Cu-Al barrel prevents galvanic oxidation between aluminum cable and copper busbars.';
+      } else if (metal === 'al-al') {
+        fam = 'Aluminum Lugs (DL / DLS Series)';
+        href = 'category-aluminum-terminal.html';
+        curAwgSku = { pid: '931281097', mpn: 'DL', title: 'DL Aluminum Lugs Cable Terminals', cat: 'Aluminum Lugs' };
+        note = 'Use pure aluminum palm lugs only when busbar or terminal pad is also aluminum.';
+      } else {
+        curAwgSku = metric >= 185
+          ? { pid: '931281281', mpn: 'DTC-200', title: 'DTC-200 Copper Cable Lugs', cat: 'Copper Lugs' }
+          : { pid: '931280395', mpn: 'DT', title: 'DT Copper lugs', cat: 'Copper Lugs' };
+      }
+
+      if (resSize) resSize.textContent = `${metric} mm² (from ${area} mm²)`;
+      if (resFam) resFam.textContent = fam;
+      if (resSku) resSku.textContent = `${curAwgSku.title} (ID ${curAwgSku.pid})`;
+      if (resNote) resNote.textContent = note;
+      if (resLink) resLink.href = href;
+    };
+
+    awgSel?.addEventListener('change', () => {
+      const val = AWG_MM2[awgSel.value];
+      if (val && mm2Inp) mm2Inp.value = String(val);
+      updateAwg();
+    });
+    mm2Inp?.addEventListener('input', () => {
+      if (awgSel) awgSel.value = '';
+      updateAwg();
+    });
+    metalSel?.addEventListener('change', updateAwg);
+    typeSel?.addEventListener('change', updateAwg);
+    bomBtn?.addEventListener('click', () => addToBom(curAwgSku));
+    updateAwg();
+  }
+
+  const toolClamp = $('#tool-clamp');
+  if (toolClamp) {
+    const lineSel = $('#clamp-line');
+    const roleSel = $('#clamp-role');
+    const metalSel = $('#clamp-metal');
+    const resFam = $('#clamp-res-family');
+    const resSku = $('#clamp-res-sku');
+    const resNote = $('#clamp-res-note');
+    const resLink = $('#clamp-res-link');
+    const bomBtn = $('#tool-clamp-bom');
+    let curClampSku = { pid: '931285874', mpn: 'CPC-1', title: 'CPC-1 Insulation Piercing Clamp', cat: 'Insulated Piercing Clamps' };
+
+    const updateClamp = () => {
+      const line = lineSel?.value || 'abc';
+      const role = roleSel?.value || 'tap';
+      const metal = metalSel?.value || 'al-al';
+      let fam = 'Insulated Piercing Clamps (CPC Series)';
+      let href = 'category-insulated-piercing-clamp.html';
+      let note = 'Confirm main and branch mm² wire ranges and bolt shear-head torque size on datasheet.';
+
+      if (role === 'equip') {
+        fam = 'Equipment Clamps (SL / SLG / ST Series)';
+        href = 'category-equipment-cable-clamp.html';
+        if (metal === 'cu-al') curClampSku = { pid: '931289315', mpn: 'SLG', title: 'SLG Copper Aluminum Transition Terminal Connectors', cat: 'Equipment Clamps' };
+        else if (metal === 'cu-cu') curClampSku = { pid: '931289257', mpn: 'ST', title: 'ST Copper Terminal Connectors', cat: 'Equipment Clamps' };
+        else curClampSku = { pid: '931289298', mpn: 'SL', title: 'SL Aluminum Terminal Connectors', cat: 'Equipment Clamps' };
+        note = 'Specify transformer/arrester stud thread or palm hole pitch and conductor diameter.';
+      } else if (role === 'susp') {
+        fam = 'Suspension Clamps (95 Series)';
+        href = 'category-suspension-clamp.html';
+        curClampSku = { pid: '931289504', mpn: '95A', title: '95A Suspension Clamps', cat: 'Suspension Clamps' };
+        note = 'Pair suspension cradles with pole brackets and stainless strapping for intermediate angles.';
+      } else if (role === 'strain') {
+        if (line === 'drop') {
+          fam = 'Anchor Clamps (DN / NF Service Drop)';
+          href = 'category-anchor-clamp.html';
+          curClampSku = { pid: '984707111', mpn: 'DN1', title: 'DN1 Anchor Clamp', cat: 'Anchor Clamps' };
+          note = 'Self-tightening wedge anchor clamp sized for insulated 2-core or 4-core service drops.';
+        } else {
+          fam = 'Strain Clamps (PA / CASU Dead-End)';
+          href = 'category-strain-clamp.html';
+          curClampSku = { pid: '933642095', mpn: 'PA2-35', title: 'PA2-35 Strain Clamps', cat: 'Strain Clamps' };
+          note = 'Verify neutral messenger cross-section and required dead-end bail length.';
+        }
+      } else if (line === 'bare') {
+        fam = 'Parallel Groove Clamps (APG / CAPG)';
+        href = 'category-parallel-groove-clamp.html';
+        if (metal === 'cu-al') {
+          curClampSku = { pid: '931284915', mpn: 'CAPG-A', title: 'CAPG-A Copper Aluminum Parallel Groove Clamps', cat: 'Parallel Groove Clamps' };
+          note = 'Bimetal CAPG inlay separates bare aluminum main conductor from copper tap wire.';
+        } else {
+          curClampSku = { pid: '931284878', mpn: 'APG-A', title: 'APG-A Parallel Groove Clamps', cat: 'Parallel Groove Clamps' };
+          note = 'Confirm bare main and jumper diameter range (ACSR/AAC) for matching groove jaws.';
+        }
+      } else {
+        curClampSku = line === 'drop'
+          ? { pid: '931285869', mpn: 'CPB', title: 'CPB Insulation Piercing Clamp', cat: 'Insulated Piercing Clamps' }
+          : { pid: '931285874', mpn: 'CPC-1', title: 'CPC-1 Insulation Piercing Clamp', cat: 'Insulated Piercing Clamps' };
+      }
+
+      if (resFam) resFam.textContent = fam;
+      if (resSku) resSku.textContent = `${curClampSku.title} (ID ${curClampSku.pid})`;
+      if (resNote) resNote.textContent = note;
+      if (resLink) resLink.href = href;
+    };
+
+    lineSel?.addEventListener('change', updateClamp);
+    roleSel?.addEventListener('change', updateClamp);
+    metalSel?.addEventListener('change', updateClamp);
+    bomBtn?.addEventListener('click', () => addToBom(curClampSku));
+    updateClamp();
+  }
 
   /* ------------------------------------------------------------ reveal */
   if (!reduceMotion && 'IntersectionObserver' in window) {

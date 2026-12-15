@@ -1,6 +1,6 @@
 # KUNDE ELECTRIC — site index for AI answer engines
 
-> Last verified against the generated site on 2026-12-13.
+> Last verified against the generated site on 2026-12-15.
 > Everything below was produced from the site's own content data, not from memory.
 > Canonical host: https://kdelec.com (no `www`). Public URLs are extensionless; the
 > underlying files are flat `.html` files at the site root.
@@ -124,6 +124,15 @@ product, cite its Product ID and state that specifications need written confirma
 - Sitemap: https://kdelec.com/sitemap.xml
 - Extended AI engineering index: https://kdelec.com/llms-full.txt
 - Search index (machine-readable, 1,511 entries): https://kdelec.com/assets/search-index.json
+- Engineering sizing tools (AWG to mm² & overhead clamp matcher): https://kdelec.com/tools
+
+### Engineering solution guides
+- [Bimetal Cable Lugs (DTL)](https://kdelec.com/bimetal-cable-lugs-dtl) — Bimetal Cable Lugs (DTL Series) for Cu-Al Termination
+- [Insulated Piercing Clamps (IPC)](https://kdelec.com/insulated-piercing-clamps-ipc) — Insulated Piercing Clamps (IPC) for ABC Aerial Bundled Cables
+- [Overhead Line Clamps & Hardware](https://kdelec.com/overhead-line-clamps-hardware) — Overhead Line Clamps: Parallel Groove, Strain, Anchor & Suspension
+- [Copper Lugs & Terminals](https://kdelec.com/copper-cable-lugs-terminals) — Copper Cable Lugs, Bare Terminals & Insulated Ring Terminals
+- [Earthing & Grounding](https://kdelec.com/earthing-grounding-materials) — Copper-Bonded Earth Rods, Grounding Clamps & Lightning Fittings
+- [Yiwu Electrical BOM Sourcing](https://kdelec.com/electrical-bom-sourcing-yiwu) — Multi-SKU Electrical Hardware BOM Consolidation from Yiwu
 
 ### Technical articles
 - [Overhead Line Clamps Selection Matrix: PG, Piercing, Strain, Anchor and Suspension Families](https://kdelec.com/blog-overhead-line-clamps-selection-matrix) — 2026-12-09, 630 words

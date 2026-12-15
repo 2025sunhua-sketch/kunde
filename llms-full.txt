@@ -1,6 +1,6 @@
 # KUNDE ELECTRIC — Extended Engineering & Catalogue Reference (llms-full.txt)
 
-> Verified snapshot generated on 2026-12-13. Canonical site: https://kdelec.com (English only).
+> Verified snapshot generated on 2026-12-15. Canonical site: https://kdelec.com (English only).
 > Entity: Yiwu Kunde Electric Co., Ltd. (KUNDE ELECTRIC), established 2015 in Yiwu, Zhejiang, China.
 > Address: A0-033~035, Binwang Market, Yiwu, Zhejiang, China | Email: sales@kdelec.com | Tel/WhatsApp: +86-13566954989
 
@@ -9,6 +9,15 @@
 - Total catalogue: 1,511 products across 39 verified categories with 8,019 WebP photographs.
 - Quotation model: Every SKU or multi-line Bill of Materials (BOM) is quoted in writing per enquiry; no prices, MOQs, lead times or blanket certification claims are published on the site.
 - Dimension drawings inside supplier detail images are visual references; buyers should request a written model datasheet before finalizing drawings or orders.
+
+## Engineering Solution Guides & Interactive Utilities
+- **Conductor & Clamp Sizing Tools** (https://kdelec.com/tools): Interactive AWG to mm² termination selector, overhead line clamp matcher, and 16-row AWG reference table wired to the BOM Quote List.
+- **Bimetal Cable Lugs (DTL)** (https://kdelec.com/bimetal-cable-lugs-dtl): Friction-welded copper-aluminum cable lugs built to terminate aluminum power conductors onto copper busbars, switchgear studs, and transformer terminals while separating dissimilar metals inside the sealed barrel.
+- **Insulated Piercing Clamps (IPC)** (https://kdelec.com/insulated-piercing-clamps-ipc): Insulation piercing tap connectors built to branch service drops, street lighting, and LV aerial bundled cables without stripping conductor insulation, using controlled shear-head bolts and sealed teeth.
+- **Overhead Line Clamps & Hardware** (https://kdelec.com/overhead-line-clamps-hardware): Complete mechanical and electrical clamping hardware for aerial bundled cables (ABC) and bare ACSR/AAC overhead conductors, covering parallel groove taps, dead-end strain anchors, suspension assemblies, and equipment clamps.
+- **Copper Lugs & Terminals** (https://kdelec.com/copper-cable-lugs-terminals): Comprehensive copper termination families covering heavy-duty tinned and bare DT/DTC/SC cable lugs, bare crimp terminals, color-coded PVC/nylon insulated terminals (RV, SV, DBV), and panel terminal blocks.
+- **Earthing & Grounding** (https://kdelec.com/earthing-grounding-materials): Complete grounding electrode and bonding hardware catalogue covering 133 grounding material listings and 6 lightning arresters: copper-bonded steel rods, solid copper rods, extensible couplings, rod clamps, and earth bars.
+- **Yiwu Electrical BOM Sourcing** (https://kdelec.com/electrical-bom-sourcing-yiwu): A single-contact Yiwu sourcing and pre-dispatch quality-control workflow across 39 verified electrical categories, built to consolidate mixed SKU orders from partner factories into palletized export consignments.
 
 ## Complete 39-Category Engineering Guides
 ## Terminals & Connection (7 categories · 252 listings)
