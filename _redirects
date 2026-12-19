@@ -675,5 +675,8 @@
 /products-category-2  /products  301
 /products-category-3  /products  301
 
+# Legacy sitemap index alias
+/sitemap-index.xml  /sitemap.xml  301
+
 # Catch-all for the retired flat product section
 /product/*  /products  301

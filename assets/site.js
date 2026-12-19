@@ -363,6 +363,72 @@
     try { await navigator.clipboard.writeText(txt); toast('BOM List copied'); }
     catch (_) { toast('Copy failed — use Contact Form'); }
   });
+  $('#bom-csv')?.addEventListener('click', () => {
+    const list = loadBom();
+    if (!list.length) { toast('BOM List is empty'); return; }
+    const csvCell = v => '"' + String(v ?? '').replace(/"/g, '""') + '"';
+    const rows = [
+      ['Product ID', 'Model / Series', 'Title', 'Category', 'Quantity'],
+      ...list.map(x => [x.pid, x.mpn, x.title, x.cat, x.qty]),
+    ];
+    const blob = new Blob([rows.map(r => r.map(csvCell).join(',')).join('\r\n')], { type: 'text/csv;charset=utf-8' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'kunde-bom-rfq.csv';
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 200);
+    toast('BOM CSV exported');
+  });
+  $('#bom-share')?.addEventListener('click', async () => {
+    const list = loadBom();
+    if (!list.length) { toast('BOM List is empty'); return; }
+    const slim = list.map(x => [x.pid, x.mpn, x.title, x.cat, x.qty]);
+    const enc = btoa(unescape(encodeURIComponent(JSON.stringify(slim))));
+    const url = location.origin + '/contact.html?bom_data=' + encodeURIComponent(enc);
+    try { await navigator.clipboard.writeText(url); toast('Shareable BOM link copied'); }
+    catch (_) { toast('Copy failed — please bookmark this page'); }
+  });
+  $('#bom-print')?.addEventListener('click', () => {
+    const list = loadBom();
+    if (!list.length) { toast('BOM List is empty'); return; }
+    const w = window.open('', '_blank', 'width=900,height=700');
+    if (!w) { toast('Allow pop-ups to print RFQ'); return; }
+    const trs = list.map((x, i) =>
+      `<tr><td>${i + 1}</td><td>${escapeHtml(x.pid)}</td><td>${escapeHtml(x.mpn)}</td><td>${escapeHtml(x.title)}</td><td>${escapeHtml(x.qty)}</td></tr>`
+    ).join('');
+    w.document.write(
+      `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>KUNDE ELECTRIC — BOM RFQ</title>` +
+      `<style>body{font:14px/1.5 system-ui,sans-serif;padding:28px;color:#111}h1{margin:0 0 6px;font-size:20px}` +
+      `.meta{color:#555;font-size:12px;margin-bottom:18px}table{width:100%;border-collapse:collapse;margin-top:12px}` +
+      `th,td{border:1px solid #ccc;padding:8px;text-align:left;font-size:13px}th{background:#f3f4f6}` +
+      `</style></head><body><h1>Yiwu Kunde Electric Co., Ltd. (KUNDE ELECTRIC) — BOM RFQ</h1>` +
+      `<div class="meta">A0-033~035, Binwang Market, Yiwu, Zhejiang, China · sales@kdelec.com · +86-13566954989 · https://kdelec.com</div>` +
+      `<table><thead><tr><th>#</th><th>Product ID</th><th>Model / Series</th><th>Description</th><th>Qty</th></tr></thead><tbody>${trs}</tbody></table>` +
+      `<script>window.onload=()=>window.print();</script></body></html>`
+    );
+    w.document.close();
+  });
+  $$('[data-print-datasheet]').forEach(btn => btn.addEventListener('click', () => window.print()));
+  if (qs.get('bom_data')) {
+    try {
+      const parsed = JSON.parse(decodeURIComponent(escape(atob(qs.get('bom_data')))));
+      if (Array.isArray(parsed) && parsed.length) {
+        const list = loadBom();
+        let added = 0;
+        parsed.forEach(row => {
+          if (!Array.isArray(row) || !row[0]) return;
+          const pid = String(row[0]);
+          if (!list.some(x => x.pid === pid)) {
+            list.push({ pid, mpn: String(row[1] || pid), title: String(row[2] || pid), cat: String(row[3] || ''), qty: String(row[4] || '100') });
+            added++;
+          }
+        });
+        saveBom(list);
+        if (added) toast(`Imported ${added} shared BOM item${added === 1 ? '' : 's'}`);
+      }
+    } catch (_) {}
+  }
   $('#bom-to-email')?.addEventListener('click', () => {
     const list = loadBom();
     if (!list.length) { toast('Add at least 1 item to your BOM List'); return; }

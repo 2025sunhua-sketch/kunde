@@ -1,6 +1,6 @@
 # KUNDE ELECTRIC — Extended Engineering & Catalogue Reference (llms-full.txt)
 
-> Verified snapshot generated on 2026-12-15. Canonical site: https://kdelec.com (English only).
+> Verified snapshot generated on 2026-12-19. Canonical site: https://kdelec.com (English only).
 > Entity: Yiwu Kunde Electric Co., Ltd. (KUNDE ELECTRIC), established 2015 in Yiwu, Zhejiang, China.
 > Address: A0-033~035, Binwang Market, Yiwu, Zhejiang, China | Email: sales@kdelec.com | Tel/WhatsApp: +86-13566954989
 
